@@ -420,3 +420,19 @@ iframe.project-media {
 
 }
 
+
+
+
+/* PLAYABLE GAME EMBED */
+
+iframe.project-embed {
+
+    height:auto;
+
+    aspect-ratio:16 / 9;
+
+    max-height:none;
+
+    background:black;
+
+}

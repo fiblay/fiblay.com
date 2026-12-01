@@ -310,6 +310,52 @@ Planned Steam release: Q4 2026.`,
             "Video Game"
         ]
 
+    },
+
+    rgb: {
+
+        title:"RGB",
+
+        gallery:[
+
+            {
+                // Playable HTML5 build embedded from itch.io
+                type:"embed",
+                src:"https://itch.io/embed-upload/20952575?color=000000",
+                thumb:"https://img.itch.zone/aW1nLzMyOTE0NjkzLnBuZw==/original/5BiWdC.png"
+            },
+
+            {
+                type:"image",
+                src:"https://img.itch.zone/aW1nLzMyOTE0NjkzLnBuZw==/original/5BiWdC.png"
+            }
+
+        ],
+
+        description:
+`Every room is a puzzle built for both of them. Red can't move the heavy stuff, and Blue can't reach the high ledges. Work together to get both subjects through the door.
+
+Play solo and switch between them, or grab a friend for local co-op on one keyboard.
+
+Solo controls: WASD to move, Space to jump (Red) / punch (Blue), E to crawl (Red) / grab (Blue), F to lift (Blue), Q to switch character, R to restart. Drag the mouse or use the arrow keys to move the camera.
+
+Click the game to give it focus before playing.
+
+Made in Godot for the Doan Digital 1st Annual Game Jam. Music by Ziggy Meyer.
+
+Also available on itch.io: https://fiblay.itch.io/rgb`,
+
+        software:[
+            "Godot"
+        ],
+
+        tags:[
+            "Puzzle-Platformer",
+            "Co-op",
+            "Game Jam",
+            "Video Game"
+        ]
+
     }
 
 };

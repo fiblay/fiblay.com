@@ -95,6 +95,24 @@ if(media.type === "youtube"){
     mediaViewer.appendChild(iframe);
  
 }
+
+    // PLAYABLE GAME EMBED (itch.io embed or self-hosted web build)
+
+    if (media.type === "embed") {
+
+        const iframe = document.createElement("iframe");
+
+        iframe.className = "project-media project-embed";
+
+        iframe.src = media.src;
+
+        iframe.allow = "autoplay; fullscreen; gamepad; cross-origin-isolated";
+
+        iframe.allowFullscreen = true;
+
+        mediaViewer.appendChild(iframe);
+
+    }
     }
 
 
@@ -190,6 +208,18 @@ function openProject(projectID) {
 
 
             thumb.src = "assets/Images/video-thumb.png";
+
+
+        }
+
+
+        // CUSTOM THUMBNAIL (used for embeds / videos when provided)
+
+
+        if (media.thumb) {
+
+
+            thumb.src = media.thumb;
 
 
         }
